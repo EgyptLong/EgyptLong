@@ -1,16 +1,20 @@
-## Hi there 👋
+# Howdy, I'm EgyptLong 🎯
 
-<!--
-**EgyptLong/EgyptLong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform engineer · PHP
 
-Here are some ideas to get you started:
+> DevOps engineer | Python & Django. Fixing bugs and making coffee. Enjoys baking and gardening. 🛠️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Loves cooking
+- Happiest with a coffee and a blank page
+- `Rust & Linux`
+- `JavaScript & Node.js`
+- `Rust`
+- `Swift`
+- `TypeScript, React & Node.js`
+- `Python & SQL`
+- `Kotlin & Android`
+- 🔭 Currently building a local-first app
+- 💬 Ask me about APIs
+- 📍 Based in Rio de Janeiro, Brazil
+
+_Happy coding!_
